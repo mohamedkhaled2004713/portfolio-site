@@ -77,7 +77,7 @@
                     <a href="#contact" class="btn btn-hero-secondary">
                         Let's Connect
                     </a>
-                    <a href="assets/Mohamed_Khaled_CV.pdf" class="btn btn-hero-cv" download="Mohamed_Khaled_CV.pdf" aria-label="Download CV">
+                    <a href="_AI_Engineer_CV (1).pdf" class="btn btn-hero-cv" download="_AI_Engineer_CV (1).pdf" aria-label="Download CV">
                         <i class="fas fa-download" aria-hidden="true"></i> Download CV
                     </a>
                 </div>
@@ -538,6 +538,24 @@
                 </div>
             </div>
 
+            <!-- Bank Marketing ML Pipeline -->
+            <div class="proj-card reveal-text" id="bank-marketing">
+                <div class="proj-card-img-wrap">
+                    <img src="assets/bank_marketing_hero.png" alt="Bank Marketing End-to-End ML Pipeline" class="proj-card-img">
+                </div>
+                <div class="proj-card-body">
+                    <div class="proj-card-badge"><i class="fas fa-chart-line"></i> MACHINE LEARNING</div>
+                    <h3 class="proj-card-title">Bank Marketing <span class="accent">ML Pipeline</span></h3>
+                    <p class="proj-card-desc">End-to-end Machine Learning pipeline predicting term deposit subscriptions on imbalanced UCI banking data (~88/12). Features automated EDA, robust feature engineering, 6 tuned ML models with 5-Fold Stratified CV, achieving 0.932 ROC-AUC and 90.8% accuracy.</p>
+                    <div class="proj-card-tags">
+                        <span>Python</span><span>Scikit-Learn</span><span>Pandas</span><span>Classification</span><span>EDA</span><span>Joblib</span>
+                    </div>
+                    <div class="proj-card-links">
+                        <a href="https://github.com/mohamedkhaled2004713/bank-marketing-ml" target="_blank" rel="noopener noreferrer" class="btn primary-btn btn-sm"><i class="fab fa-github"></i> View on GitHub</a>
+                    </div>
+                </div>
+            </div>
+
         </div>
     </section>
 
@@ -589,7 +607,7 @@
             </div>
         </div>
         <div class="cert-download reveal-text">
-            <a href="certificates.pdf" target="_blank" rel="noopener" class="btn primary-btn" aria-label="View official certificates PDF">
+            <a href="شهادات_merged.pdf" target="_blank" rel="noopener" class="btn primary-btn" aria-label="View official certificates PDF">
                 <i class="fas fa-file-pdf" aria-hidden="true"></i> View Official Certificates
             </a>
         </div>
@@ -876,8 +894,14 @@
             if (m(['pixel','pixelforge','filter','image processing','فلتر','صور'])) 
                 return '<b>PixelForge</b> is a hardware-accelerated image manipulation studio supporting 20+ real-time convolution filters, custom presets, and multi-format export via pure HTML5 Canvas.';
             
+            if (m(['bank','marketing','banking','deposit','بنك','تسويق','ودائع','وديعة'])) 
+                return '<b>Bank Marketing ML Pipeline</b> is an end-to-end Machine Learning classification system on 45K+ UCI records. It handles ~88/12 class imbalance, benchmarks 6 tuned algorithms (Gradient Boosting, Random Forest, Logistic Regression, etc.), achieving 0.932 ROC-AUC and 90.8% accuracy with a production-ready Joblib pipeline.';
+
+            if (m(['cv','resume','سيرة','سيره'])) 
+                return 'You can download Mohamed\'s latest AI Engineer CV directly using the <b>Download CV</b> button in the hero section or <a href="_AI_Engineer_CV (1).pdf" download="_AI_Engineer_CV (1).pdf" style="color:var(--accent);font-weight:600;text-decoration:underline;">click here to download it</a>.';
+
             if (m(['project','portfolio','work','مشاريع','مشروع','اعمال'])) 
-                return 'Mohamed has built 5 production-grade AI projects:<br>• <b>Smart Glasses AI</b> (Flagship Wearable)<br>• <b>Cognitive Hybrid RAG</b><br>• <b>Sentinel-AI</b> (Multi-Agent)<br>• <b>AUT University Chatbot</b><br>• <b>PixelForge</b><br>Ask me for details on any of them!';
+                return 'Mohamed has built 6 production-grade AI projects:<br>• <b>Smart Glasses AI</b> (Flagship Wearable)<br>• <b>Cognitive Hybrid RAG</b><br>• <b>Bank Marketing ML Pipeline</b><br>• <b>Sentinel-AI</b> (Multi-Agent)<br>• <b>AUT University Chatbot</b><br>• <b>PixelForge</b><br>Ask me for details on any of them!';
             
             // Skills & Tech Stack
             if (m(['skill','مهارات','programming','tech','tools','تقنيات','لغات','python','yolo','langchain'])) 

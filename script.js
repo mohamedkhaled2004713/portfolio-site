@@ -520,7 +520,8 @@ function initProjectSubnav() {
         document.getElementById('rag-system'),
         document.getElementById('sentinel'),
         document.getElementById('aut-chatbot'),
-        document.getElementById('pixelforge')
+        document.getElementById('pixelforge'),
+        document.getElementById('bank-marketing')
     ].filter(Boolean);
 
     if (!sections.length) return;
