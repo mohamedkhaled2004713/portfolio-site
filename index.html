@@ -77,7 +77,7 @@
                     <a href="#contact" class="btn btn-hero-secondary">
                         Let's Connect
                     </a>
-                    <a href="_AI_Engineer_CV (1).pdf" class="btn btn-hero-cv" download="_AI_Engineer_CV (1).pdf" aria-label="Download CV">
+                    <a href="Mohamed_Khaled_AI_Engineer_CV2.pdf" class="btn btn-hero-cv" download="Mohamed_Khaled_AI_Engineer_CV2.pdf" aria-label="Download CV">
                         <i class="fas fa-download" aria-hidden="true"></i> Download CV
                     </a>
                 </div>
@@ -176,7 +176,7 @@
             </div>
             <div class="about-stats reveal-text">
                 <div class="stat-box tilt-card">
-                    <h3 class="counter" data-target="5">0</h3>
+                    <h3 class="counter" data-target="7">0</h3>
                     <p>AI Projects Built</p>
                 </div>
                 <div class="stat-box tilt-card">
@@ -462,6 +462,24 @@
             <h3 class="other-projects-title">More <span class="accent">Projects</span></h3>
         </div>
         <div class="other-projects-grid">
+
+            <!-- FinTech CX & Market Intelligence -->
+            <div class="proj-card reveal-text" id="fintech-cx">
+                <div class="proj-card-img-wrap">
+                    <img src="assets/fintech_cx_hero.jpg" alt="FinTech CX & Market Intelligence Platform" class="proj-card-img">
+                </div>
+                <div class="proj-card-body">
+                    <div class="proj-card-badge"><i class="fas fa-landmark"></i> FINTECH &amp; RAG</div>
+                    <h3 class="proj-card-title">FinTech CX &amp; <span class="accent">Market Intelligence</span></h3>
+                    <p class="proj-card-desc">Full-stack FinTech customer experience and financial intelligence platform combining multi-tenant ChromaDB Hybrid RAG, Google Gemini, HITL review queues, precision Decimal installment scheduling (3–120 months), and profit-target forecasting dashboards.</p>
+                    <div class="proj-card-tags">
+                        <span>FastAPI</span><span>Streamlit</span><span>ChromaDB</span><span>Gemini AI</span><span>SQLAlchemy</span><span>Pandas</span>
+                    </div>
+                    <div class="proj-card-links">
+                        <a href="https://github.com/mohamedkhaled2004713/fintech-cx-market-intelligence" target="_blank" rel="noopener noreferrer" class="btn primary-btn btn-sm"><i class="fab fa-github"></i> View on GitHub</a>
+                    </div>
+                </div>
+            </div>
 
             <!-- Cognitive Hybrid RAG -->
             <div class="proj-card reveal-text" id="rag-system">
@@ -897,11 +915,14 @@
             if (m(['bank','marketing','banking','deposit','بنك','تسويق','ودائع','وديعة'])) 
                 return '<b>Bank Marketing ML Pipeline</b> is an end-to-end Machine Learning classification system on 45K+ UCI records. It handles ~88/12 class imbalance, benchmarks 6 tuned algorithms (Gradient Boosting, Random Forest, Logistic Regression, etc.), achieving 0.932 ROC-AUC and 90.8% accuracy with a production-ready Joblib pipeline.';
 
+            if (m(['fintech','cx','market intelligence','installment','تقسيط','تمويل'])) 
+                return '<b>FinTech CX &amp; Market Intelligence</b> is a full-stack financial intelligence and customer experience platform built with FastAPI, Streamlit, ChromaDB Hybrid RAG, and Google Gemini — featuring role-based client/staff portals, HITL ticket review, precision Decimal installment scheduling, and profit-target forecasting.';
+
             if (m(['cv','resume','سيرة','سيره'])) 
-                return 'You can download Mohamed\'s latest AI Engineer CV directly using the <b>Download CV</b> button in the hero section or <a href="_AI_Engineer_CV (1).pdf" download="_AI_Engineer_CV (1).pdf" style="color:var(--accent);font-weight:600;text-decoration:underline;">click here to download it</a>.';
+                return 'You can download Mohamed\'s latest AI Engineer CV directly using the <b>Download CV</b> button in the hero section or <a href="Mohamed_Khaled_AI_Engineer_CV2.pdf" download="Mohamed_Khaled_AI_Engineer_CV2.pdf" style="color:var(--accent);font-weight:600;text-decoration:underline;">click here to download it</a>.';
 
             if (m(['project','portfolio','work','مشاريع','مشروع','اعمال'])) 
-                return 'Mohamed has built 6 production-grade AI projects:<br>• <b>Smart Glasses AI</b> (Flagship Wearable)<br>• <b>Cognitive Hybrid RAG</b><br>• <b>Bank Marketing ML Pipeline</b><br>• <b>Sentinel-AI</b> (Multi-Agent)<br>• <b>AUT University Chatbot</b><br>• <b>PixelForge</b><br>Ask me for details on any of them!';
+                return 'Mohamed has built 7 production-grade AI projects:<br>• <b>Smart Glasses AI</b> (Flagship Wearable)<br>• <b>FinTech CX &amp; Market Intelligence</b><br>• <b>Cognitive Hybrid RAG</b><br>• <b>Bank Marketing ML Pipeline</b><br>• <b>Sentinel-AI</b> (Multi-Agent)<br>• <b>AUT University Chatbot</b><br>• <b>PixelForge</b><br>Ask me for details on any of them!';
             
             // Skills & Tech Stack
             if (m(['skill','مهارات','programming','tech','tools','تقنيات','لغات','python','yolo','langchain'])) 

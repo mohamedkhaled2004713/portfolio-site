@@ -517,6 +517,7 @@ function initProjectSubnav() {
     const pills = subnav.querySelectorAll('.project-pill');
     const sections = [
         document.getElementById('smart-glasses'),
+        document.getElementById('fintech-cx'),
         document.getElementById('rag-system'),
         document.getElementById('sentinel'),
         document.getElementById('aut-chatbot'),
